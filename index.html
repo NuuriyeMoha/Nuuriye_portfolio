@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Nuuriye Mohamed - Front-End Developer & UI Designer Portfolio">
+  <title>Nuuriye Mohamed | Front-End Developer & UI Designer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Custom cursor (optional) -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-outline" id="cursorOutline"></div>
+
+  <header class="header glass-nav">
+    <div class="container nav-container">
+      <a href="#" class="logo">Nuuriye<span class="logo-accent">.dev</span></a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <ul>
+          <li><a href="#home" class="nav-link active-nav">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="theme-toggle-wrapper">
+        <button id="themeToggle" class="theme-toggle" aria-label="Dark/Light mode">
+          <i class="fas fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section with Typing Animation -->
+    <section id="home" class="section hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge floating-badge">
+            <span class="badge-text"><i class="fas fa-code"></i>  crafting digital excellence</span>
+          </div>
+          <h1 class="hero-title glow-text">Nuuriye Mohamed</h1>
+          <h2 class="hero-subtitle typing-wrapper">
+            <span id="typing-text" class="typed-text"></span><span class="cursor-blink">|</span>
+          </h2>
+          <p class="hero-description">I build immersive, high-performance web experiences with pixel-perfect precision and human-centered design. Let's turn ideas into reality.</p>
+          <div class="hero-buttons magnetic-buttons">
+            <a href="#projects" class="btn btn-primary magnetic"><i class="fas fa-arrow-down"></i> Explore Work</a>
+            <a href="#contact" class="btn btn-outline magnetic"><i class="fas fa-paper-plane"></i> Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-image parallax-img">
+          <img src="images/Gemini_Generated_Image_wzqx3owzqx3owzqx.png" alt="Nuuriye Mohamed - profile photo" class="profile-img floating-img">
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">get to know me</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>I'm Nuuriye, a front-end developer with a passion for creating beautiful, responsive, and user-friendly websites. With 5+ years of experience, I've helped startups and businesses bring their digital vision to life.</p>
+            <p>Driven by minimalistic design, micro-interactions, and performance — I'm obsessed with crafting interfaces that feel intuitive, modern, and memorable. Outside coding, I mentor devs and explore generative art.</p>
+            <div class="about-stats">
+              <div class="stat-item"><i class="fas fa-trophy"></i> <span>20+</span> projects delivered</div>
+              <div class="stat-item"><i class="fas fa-smile"></i> <span>100%</span> client satisfaction</div>
+              <div class="stat-item"><i class="fas fa-clock"></i> <span>5+</span> years experience</div>
+            </div>
+          </div>
+          <div class="about-icon-card glass-card">
+            <i class="fas fa-user-astronaut"></i>
+            <h3>Design • Code • Innovate</h3>
+            <p>Always eager to explore emerging tools and design systems</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">expertise & tools</span>
+          <h2 class="section-title">Technical Mastery</h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="skills-container">
+          <div class="skill-card"><div class="skill-info"><i class="fab fa-html5 skill-icon"></i> <span>HTML5</span><span class="skill-percent">95%</span></div><div class="progress-bar"><div class="progress-fill" style="width: 0%"></div></div></div>
+          <div class="skill-card"><div class="skill-info"><i class="fab fa-css3-alt skill-icon"></i> <span>CSS3 / Tailwind</span><span class="skill-percent">92%</span></div><div class="progress-bar"><div class="progress-fill" style="width: 0%"></div></div></div>
+          <div class="skill-card"><div class="skill-info"><i class="fab fa-js skill-icon"></i> <span>JavaScript (ES2024+)</span><span class="skill-percent">90%</span></div><div class="progress-bar"><div class="progress-fill" style="width: 0%"></div></div></div>
+          <div class="skill-card"><div class="skill-info"><i class="fab fa-react skill-icon"></i> <span>React / Next.js</span><span class="skill-percent">88%</span></div><div class="progress-bar"><div class="progress-fill" style="width: 0%"></div></div></div>
+          <div class="skill-card"><div class="skill-info"><i class="fas fa-paintbrush skill-icon"></i> <span>UI/UX Design</span><span class="skill-percent">89%</span></div><div class="progress-bar"><div class="progress-fill" style="width: 0%"></div></div></div>
+          <div class="skill-card"><div class="skill-info"><i class="fas fa-database skill-icon"></i> <span>Git & CI/CD</span><span class="skill-percent">85%</span></div><div class="progress-bar"><div class="progress-fill" style="width: 0%"></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">recent showcase</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="projects-grid">
+          <div class="project-card glass-card tilt-card"><div class="project-icon"><i class="fas fa-chart-line"></i></div><h3>Nebula Analytics</h3><p>Interactive dashboard with real-time data visualization.</p><div class="project-tech"><span>React</span><span>D3.js</span></div><div class="project-links"><a href="#" class="project-link">Live Demo <i class="fas fa-arrow-right"></i></a></div></div>
+          <div class="project-card glass-card tilt-card"><div class="project-icon"><i class="fas fa-palette"></i></div><h3>Artify Studio</h3><p>AI-powered art generation platform with minimalistic UI.</p><div class="project-tech"><span>Vue</span><span>GSAP</span></div><div class="project-links"><a href="#" class="project-link">Live Demo <i class="fas fa-arrow-right"></i></a></div></div>
+          <div class="project-card glass-card tilt-card"><div class="project-icon"><i class="fas fa-leaf"></i></div><h3>EcoTrack</h3><p>Carbon footprint tracker with immersive storytelling.</p><div class="project-tech"><span>JS</span><span>API</span></div><div class="project-links"><a href="#" class="project-link">Live Demo <i class="fas fa-arrow-right"></i></a></div></div>
+          <div class="project-card glass-card tilt-card"><div class="project-icon"><i class="fas fa-layer-group"></i></div><h3>Horizon UI Kit</h3><p>Modular component library used by 200+ designers.</p><div class="project-tech"><span>SCSS</span><span>Accessibility</span></div><div class="project-links"><a href="#" class="project-link">Live Demo <i class="fas fa-arrow-right"></i></a></div></div>
+          <div class="project-card glass-card tilt-card"><div class="project-icon"><i class="fas fa-wallet"></i></div><h3>FinTech Vault</h3><p>Secure personal finance manager with chart insights.</p><div class="project-tech"><span>Next.js</span><span>Node</span></div><div class="project-links"><a href="#" class="project-link">Live Demo <i class="fas fa-arrow-right"></i></a></div></div>
+          <div class="project-card glass-card tilt-card"><div class="project-icon"><i class="fas fa-cube"></i></div><h3>Portfolio 2026</h3><p>Immersive portfolio concept with glassmorphism.</p><div class="project-tech"><span>Three.js</span><span>GSAP</span></div><div class="project-links"><a href="#" class="project-link">Live Demo <i class="fas fa-arrow-right"></i></a></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">what i offer</span>
+          <h2 class="section-title">Premium Services</h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="services-grid">
+          <div class="service-card glass-card"><i class="fas fa-code service-icon"></i><h3>Web Development</h3><p>High-performance, responsive websites with modern tech.</p></div>
+          <div class="service-card glass-card"><i class="fas fa-mobile-alt service-icon"></i><h3>UI/UX Design</h3><p>User journeys, wireframes, high-fidelity prototypes.</p></div>
+          <div class="service-card glass-card"><i class="fas fa-rocket service-icon"></i><h3>Performance & SEO</h3><p>Core Web Vitals optimization and lighthouse perfection.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">let's connect</span>
+          <h2 class="section-title">Start a project</h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="contact-wrapper">
+          <div class="contact-info">
+            <h3><i class="fas fa-comment-dots"></i> Let’s talk work</h3>
+            <p>Got a project in mind? Let’s collaborate and build something remarkable.</p>
+            <div class="contact-socials">
+              <a href="#"><i class="fab fa-github"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-dribbble"></i></a>
+            </div>
+            <div class="contact-extra"><p><i class="fas fa-envelope"></i> nuuriye@devportfolio.com</p><p><i class="fas fa-map-marker-alt"></i> Nairobi / Remote</p></div>
+          </div>
+          <form id="contactForm" class="contact-form glass-card">
+            <div class="form-group"><input type="text" id="name" placeholder="Full name" required><small class="error-msg" id="nameError"></small></div>
+            <div class="form-group"><input type="email" id="email" placeholder="Email address" required><small class="error-msg" id="emailError"></small></div>
+            <div class="form-group"><textarea id="message" rows="4" placeholder="Tell me about your idea..." required></textarea><small class="error-msg" id="msgError"></small></div>
+            <button type="submit" class="btn btn-primary submit-btn"><i class="fas fa-paper-plane"></i> Send Message</button>
+            <p id="formFeedback" class="form-feedback"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p class="copyright">© 2026 Nuuriye Mohamed — Crafted with <i class="fas fa-heart"></i> for modern web.</p>
+      <div class="footer-links"><a href="#home">Home</a><a href="#projects">Work</a><a href="#contact">Contact</a></div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>

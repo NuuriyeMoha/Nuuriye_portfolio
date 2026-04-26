@@ -82,7 +82,17 @@ body {
   -webkit-background-clip: text;
   color: transparent;
 }
+.progress-fill.html { width: 95%; background: #f97316; }
+.progress-fill.js   { width: 90%; background: #facc15; }
+.progress-fill.ps   { width: 88%; background: #38bdf8; }
+.progress-fill.uiux { width: 96%; background: #a855f7; }
 
+/* animation */
+@keyframes fillBar {
+  from {
+    width: 0;
+  }
+}
 /* Hamburger */
 .mobile-menu-btn {
   display: flex;
@@ -97,14 +107,34 @@ body {
   border-radius: 10px;
   transition: 0.25s;
 }
+/* ========== MOBILE DARK MODE NAV MENU ONLY ========== */
+@media (max-width: 768px) {
 
+  body.dark .nav-links {
+    background: rgba(17, 24, 39, 0.95); /* dark glass */
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    backdrop-filter: blur(30px);
+  }
+
+  body.dark .nav-links a {
+    color: #e2e8f0; /* light text */
+  }
+
+  body.dark .nav-links a:hover,
+  body.dark .nav-links a.active-nav {
+    color: var(--accent);
+    background: rgba(255,255,255,0.08);
+  }
+
+}
 .mobile-menu-btn:hover {
   background: rgba(59,130,246,0.1);
 }
 
 /* Theme toggle */
 .theme-toggle {
-  background: transparent;
+  background: white;
   border: none;
   font-size: 1.3rem;
   cursor: pointer;

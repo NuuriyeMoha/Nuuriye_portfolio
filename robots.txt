@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /Nuuriye_portfolio/admin
+
+Sitemap: https://nuuriyemoha.github.io/Nuuriye_portfolio/sitemap.xml

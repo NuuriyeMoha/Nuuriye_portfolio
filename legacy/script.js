@@ -1,3 +1,8 @@
+
+
+
+
+
 // script.js - Complete JavaScript with all animations and mobile menu
 document.addEventListener('DOMContentLoaded', function() {
   // ========== DARK MODE TOGGLE ==========
@@ -333,6 +338,18 @@ document.addEventListener('DOMContentLoaded', function() {
           feedback.style.color = '#ef4444';
         }
       }
+    });
+  }
+});
+// Make entire project cards clickable
+document.querySelectorAll('.project-card').forEach(card => {
+  card.style.cursor = 'pointer';
+  const link = card.querySelector('.project-link');
+  if (link && link.href) {
+    card.addEventListener('click', (e) => {
+      // Don't trigger if the click was on the link itself (to avoid double navigation)
+      if (e.target.closest('.project-link')) return;
+      window.open(link.href, link.target || '_blank');
     });
   }
 });

@@ -1,0 +1,8 @@
+# Minimal Supabase CLI config. Link this folder to your cloud project before deploying functions.
+project_id = "nuuriye-portfolio"
+
+[functions.submit-contact]
+verify_jwt = false
+
+[functions.admin-login-code]
+verify_jwt = true

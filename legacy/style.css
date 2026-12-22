@@ -85,6 +85,7 @@ body {
 .progress-fill.html { width: 95%; background: #f97316; }
 .progress-fill.js   { width: 90%; background: #facc15; }
 .progress-fill.ps   { width: 88%; background: #38bdf8; }
+.progress-fill.my   { width: 88%; background: #021632; }
 .progress-fill.uiux { width: 96%; background: #a855f7; }
 
 /* animation */

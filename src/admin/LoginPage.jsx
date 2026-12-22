@@ -14,7 +14,7 @@ function loginErrorMessage(err, fallback) {
 }
 
 export default function LoginPage() {
-  const { signIn, resendLoginCode, verifyLoginCode, session, isMember, isAdmin, configured } = useAuth()
+  const { signIn, resendLoginCode, verifyLoginCode, signOut, session, isMember, isAdmin, configured } = useAuth()
   const { theme, toggleTheme, t } = usePreferences()
   const [error, setError] = useState('')
   const [notice, setNotice] = useState('')
@@ -73,6 +73,21 @@ export default function LoginPage() {
       setNotice('A new verification code was sent to your email.')
     } catch (err) {
       setError(loginErrorMessage(err, 'The verification code could not be sent.'))
+    } finally {
+      setLoading(false)
+    }
+  }
+
+  async function onBackToLogin() {
+    setLoading(true)
+    setError('')
+    setNotice('')
+    try {
+      await signOut()
+      setPendingEmail('')
+      setCode('')
+    } catch (err) {
+      setError(loginErrorMessage(err, 'Could not return to login.'))
     } finally {
       setLoading(false)
     }
@@ -154,6 +169,9 @@ export default function LoginPage() {
               Resend code
             </button>
           </div>
+          <button type="button" onClick={onBackToLogin} disabled={loading} className="text-sm text-mist underline-offset-4 hover:text-paper hover:underline disabled:opacity-60">
+            Back to login
+          </button>
           {notice && <p className="text-sm text-mist">{notice}</p>}
           {error && <p role="alert" className="text-sm text-brass-soft">{error}</p>}
         </form>

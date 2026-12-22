@@ -67,15 +67,14 @@ The browser sends the form fields to `submit-contact`. The function enforces fie
 
 ## Deployment
 
-The live site is published on GitHub Pages at `https://nuuriyemoha.github.io/Nuuriye_portfolio/`.
+The live site is published on Netlify at `https://nuuriye.netlify.app/`.
 
-1. Set `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, and `VITE_SITE_URL` for the production build.
-2. Run `npm run build`. The production base path is `/Nuuriye_portfolio/`.
-3. Copy `dist/index.html` to `dist/404.html` so project and admin routes still load.
-4. Publish the `dist` folder to the `gh-pages` branch.
-5. Keep `/admin` out of the sitemap.
+1. Set `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, and `VITE_SITE_URL` in Netlify.
+2. Build command: `npm run build`. Publish directory: `dist`.
+3. `netlify.toml` already rewrites client routes and sets security headers.
+4. Keep `/admin` out of the sitemap.
 
-`netlify.toml` remains available if the site later moves to Netlify. Set the same environment variables there, and change the Vite base path back to `/`.
+GitHub Pages can still be used with `VITE_BASE_PATH=/Nuuriye_portfolio/` and `VITE_SITE_URL=https://nuuriyemoha.github.io/Nuuriye_portfolio`.
 
 ## Security checklist
 
